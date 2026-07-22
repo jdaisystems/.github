@@ -26,4 +26,4 @@ No autonomous publishing.**
 
 ---
 
-<sub>JDAI is a product of JD AI Systems. Built on Base.</sub>
+<sub>JDAI is a product of JD AI Systems. Its onchain identity is deployed on Base.</sub>
